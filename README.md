@@ -2,7 +2,7 @@
 
 Two-way traffic light controller described in VHDL with a **finite state machine**, a **seconds counter** and a **clock divider**, organized as a hierarchical design with a top-level entity. Synthesized in Intel Quartus Prime and verified in ModelSim.
 
-Final project of the **Digital Electronics II** course of the Telecommunications Engineering program at IFSC São José, developed by **Bernardo Muniz, Ygor Martins and Germano Coelho**.
+Developed by **Bernardo Muniz, Ygor Martins and Germano Coelho**.
 
 ## How it works
 
