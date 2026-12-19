@@ -1,6 +1,6 @@
 vlib rtl_work
 vmap work rtl_work
-vcom -93 -work work {../../src/timer_sec.vhd}
+vcom -93 -work work {../../src/div_clk.vhd}
 
 vsim work.div_clk(clk_division)
 

@@ -1,7 +1,7 @@
 vlib rtl_work
 vmap work rtl_work
 
-vcom -93 -work work {../../src/timer_sec.vhd}
+vcom -93 -work work {../../src/FSM_semaforo.vhd}
 
 vsim work.fsm_semaforo(semaforos)
 

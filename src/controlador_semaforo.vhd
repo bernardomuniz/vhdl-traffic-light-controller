@@ -70,7 +70,7 @@ architecture ifsc of controlador_semaforo is
 	 -- Declaração dos componentes usados
 begin
 	
-    U1 : div_clk generic map(fclock => FCLK, Nbits => Nbits_timer)
+    U1 : div_clk generic map(fclock => FCLK, Nbits => Nbits_clk)
 			port map(clk_in => CLK50MHz,
 						reset => RESET_PB,
 						ena_out => ena_1sec,
