@@ -1,0 +1,8 @@
+# ModelSim scripts are Tcl
+*.do linguist-language=Tcl
+# The report is documentation, not source code
+docs/** linguist-documentation
+*.qar binary
+*.pdf binary
+*.png binary
+*.jpg binary

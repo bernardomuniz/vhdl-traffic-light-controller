@@ -1,0 +1,22 @@
+# Quartus Prime build output
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+*.qws
+*.rpt
+*.summary
+*.smsg
+
+# ModelSim
+rtl_work/
+work/
+transcript
+*.wlf
+modelsim.ini
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
