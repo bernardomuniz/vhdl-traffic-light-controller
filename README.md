@@ -1,9 +1,5 @@
 # VHDL Traffic Light Controller
 
-![VHDL](https://img.shields.io/badge/VHDL-93-6b4fbb)
-![Quartus](https://img.shields.io/badge/Intel-Quartus%20Prime-0071C5?logo=intel&logoColor=white)
-![ModelSim](https://img.shields.io/badge/Sim-ModelSim-555)
-
 Two-way traffic light controller described in VHDL with a **finite state machine**, a **seconds counter** and a **clock divider**, organized as a hierarchical design with a top-level entity. Synthesized in Intel Quartus Prime and verified in ModelSim.
 
 Final project of the **Digital Electronics II** course of the Telecommunications Engineering program at IFSC São José, developed by **Bernardo Muniz, Ygor Martins and Germano Coelho**.
